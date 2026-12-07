@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,738 · **Forks**: 122 · **Open issues**: 57 · **Contributors**: 27
+- **Stars**: 3,738 · **Forks**: 123 · **Open issues**: 57 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 38 · **Open PRs**: 6 · **Closed issues**: 31 · **Open issues**: 26 · **Commits**: 91
+- **Releases**: 19 · **Merged PRs**: 38 · **Open PRs**: 7 · **Closed issues**: 31 · **Open issues**: 26 · **Commits**: 91
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 6 | 0 | 2 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 6 | 1 | 4 | 0 |
-| last720d | 2024-12-16 | 1 | 6 | 6 | 3 | 6 | 9 |
+| 30d | 2026-11-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-09-08 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last180d | 2026-06-10 | 0 | 0 | 7 | 0 | 2 | 0 |
+| 360d | 2025-12-12 | 0 | 0 | 7 | 1 | 4 | 0 |
+| last720d | 2024-12-17 | 1 | 6 | 7 | 3 | 6 | 9 |
 
 ## Release assets
 
@@ -105,6 +105,20 @@ Lowest-scoring checks:
 | [curlie_1.8.2_windows_armv6.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv6.zip) | 1.1 MiB | `native/win/x64` |
 | [curlie_1.8.2_windows_armv7.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv7.zip) | 1.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/curlie). **40** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.8.2` | ✅ latest |
+| Debian 14 | `1.8.2` | ✅ latest |
+| Arch | `1.8.2` | ✅ latest |
+| Homebrew | `1.8.2` | ✅ latest |
+| Nix unstable | `1.8.2` | ✅ latest |
+| Alpine edge | `1.8.2` | ✅ latest |
+| openSUSE Tumbleweed | `1.8.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `curlie` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +128,4 @@ Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:08Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:24:44Z._
