@@ -1,14 +1,3 @@
-- repo: nix_stable_24_11
-  srcname: curlie
-  visiblename: curlie
-  version: 1.7.2
-  origversion: null
-  status: outdated
-  summary: Frontend to curl that adds the ease of use of httpie, without compromising on features and performance
-  maintainers:
-    - maximilian@mbosch.me
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: curlie
@@ -333,7 +322,7 @@
   binname: curlie
   visiblename: ftp/curlie
   version: 1.8.2
-  origversion: 1.8.2_3
+  origversion: 1.8.2_4
   status: newest
   summary: Frontend to cURL that adds the ease of use of HTTPie
   maintainers:
@@ -457,6 +446,17 @@
   licenses:
     - MIT
 - repo: nix_stable_24_05
+  srcname: curlie
+  visiblename: curlie
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  summary: Frontend to curl that adds the ease of use of httpie, without compromising on features and performance
+  maintainers:
+    - maximilian@mbosch.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
   srcname: curlie
   visiblename: curlie
   version: 1.7.2
