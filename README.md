@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,738 · **Forks**: 124 · **Open issues**: 57 · **Contributors**: 27
+- **Stars**: 3,741 · **Forks**: 124 · **Open issues**: 57 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 38 · **Open PRs**: 9 · **Closed issues**: 31 · **Open issues**: 26 · **Commits**: 91
+- **Releases**: 19 · **Merged PRs**: 38 · **Open PRs**: 11 · **Closed issues**: 31 · **Open issues**: 26 · **Commits**: 91
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 6 | 0 | 2 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 9 | 0 | 2 | 0 |
-| 360d | 2025-12-20 | 0 | 0 | 9 | 1 | 4 | 0 |
-| last720d | 2024-12-25 | 1 | 6 | 9 | 3 | 6 | 9 |
+| 30d | 2026-11-16 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 8 | 0 | 2 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 11 | 0 | 2 | 0 |
+| 360d | 2025-12-21 | 0 | 0 | 11 | 1 | 4 | 0 |
+| last720d | 2024-12-26 | 1 | 6 | 11 | 3 | 6 | 9 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:52:54Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:22:42Z._
