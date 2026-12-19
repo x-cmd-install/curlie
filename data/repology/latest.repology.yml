@@ -1,3 +1,11 @@
+- repo: gnuguix
+  srcname: curlie
+  binname: curlie
+  visiblename: curlie
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: The power of curl, the ease of use of httpie
 - repo: alpine_3_18
   subrepo: community
   srcname: curlie
@@ -50,6 +58,13 @@
     - aklitzing@gmail.com
   licenses:
     - MIT
+- repo: homebrew
+  srcname: curlie
+  visiblename: curlie
+  version: 1.8.2
+  origversion: null
+  status: newest
+  summary: Power of curl, ease of use of httpie
 - repo: alpine_3_20
   subrepo: community
   srcname: curlie
@@ -180,6 +195,20 @@
     - aklitzing@gmail.com
   licenses:
     - MIT
+- repo: kali_rolling
+  subrepo: main
+  srcname: curlie
+  binnames:
+    - curlie
+  visiblename: curlie
+  version: 1.8.2
+  origversion: 1.8.2-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - nilsonfsilva@hotmail.com
+  categories:
+    - net
 - repo: alpine_3_25
   subrepo: community
   srcname: curlie
@@ -342,35 +371,6 @@
     - MIT
   categories:
     - net-misc
-- repo: gnuguix
-  srcname: curlie
-  binname: curlie
-  visiblename: curlie
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: The power of curl, the ease of use of httpie
-- repo: homebrew
-  srcname: curlie
-  visiblename: curlie
-  version: 1.8.2
-  origversion: null
-  status: newest
-  summary: Power of curl, ease of use of httpie
-- repo: kali_rolling
-  subrepo: main
-  srcname: curlie
-  binnames:
-    - curlie
-  visiblename: curlie
-  version: 1.8.2
-  origversion: 1.8.2-1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - nilsonfsilva@hotmail.com
-  categories:
-    - net
 - repo: liguros_stable
   srcname: net-misc/curlie
   visiblename: net-misc/curlie
@@ -384,6 +384,15 @@
     - MIT
   categories:
     - net-misc
+- repo: wakemeops
+  subrepo: terminal
+  binname: curlie
+  visiblename: curlie
+  version: 1.7.1
+  origversion: 1.7.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: liguros_develop
   srcname: net-misc/curlie
   visiblename: net-misc/curlie
@@ -555,7 +564,7 @@
     - curlie-debugsource
   visiblename: curlie
   version: 1.8.2
-  origversion: 1.8.2-1.7
+  origversion: 1.8.2-1.8
   status: newest
   summary: a frontend to curl that adds the ease of use of httpie
   licenses:
@@ -678,15 +687,6 @@
   visiblename: curlie
   version: 1.7.2
   origversion: 1.7.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: curlie
-  visiblename: curlie
-  version: 1.7.1
-  origversion: 1.7.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
