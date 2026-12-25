@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,743 · **Forks**: 125 · **Open issues**: 57 · **Contributors**: 28
+- **Stars**: 3,744 · **Forks**: 125 · **Open issues**: 57 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 10 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 1 | 11 | 0 | 0 | 1 |
-| 90d | 2026-09-25 | 0 | 1 | 14 | 0 | 1 | 1 |
-| last180d | 2026-06-27 | 0 | 1 | 16 | 0 | 2 | 1 |
-| 360d | 2025-12-29 | 0 | 1 | 17 | 1 | 4 | 1 |
-| last720d | 2025-01-03 | 1 | 7 | 17 | 3 | 6 | 10 |
+| 30d | 2026-11-25 | 0 | 1 | 10 | 0 | 0 | 1 |
+| last60d | 2026-10-26 | 0 | 1 | 11 | 0 | 0 | 1 |
+| 90d | 2026-09-26 | 0 | 1 | 14 | 0 | 1 | 1 |
+| last180d | 2026-06-28 | 0 | 1 | 16 | 0 | 2 | 1 |
+| 360d | 2025-12-30 | 0 | 1 | 17 | 1 | 4 | 1 |
+| last720d | 2025-01-04 | 1 | 7 | 17 | 3 | 6 | 10 |
 
 ## Release assets
 
@@ -105,20 +105,6 @@ Lowest-scoring checks:
 | [curlie_1.8.2_windows_armv6.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv6.zip) | 1.1 MiB | `native/win/x64` |
 | [curlie_1.8.2_windows_armv7.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv7.zip) | 1.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **58** distros on [repology.org](https://repology.org/project/curlie). **40** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.8.2` | ✅ latest |
-| Debian 14 | `1.8.2` | ✅ latest |
-| Arch | `1.8.2` | ✅ latest |
-| Homebrew | `1.8.2` | ✅ latest |
-| Nix unstable | `1.8.2` | ✅ latest |
-| Alpine edge | `1.8.2` | ✅ latest |
-| openSUSE Tumbleweed | `1.8.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `curlie` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -128,4 +114,4 @@ Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:11:32Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:12:46Z._
