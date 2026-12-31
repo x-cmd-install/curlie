@@ -14,14 +14,14 @@ x install curlie
 
 ## Code insight
 
-Total: **1,008** lines of code across **19** files in the top 5 languages.
+Total: **1,035** lines of code across **19** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,006 | 46 | 86 | 16 |
+| Go | 1,033 | 45 | 89 | 16 |
 | Sh | 1 | 1 | 1 | 1 |
 | Yaml | 1 | 0 | 0 | 1 |
-| Markdown | 0 | 73 | 40 | 1 |
+| Markdown | 0 | 99 | 55 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.2` (2025-03-07)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 3,746 · **Forks**: 128 · **Open issues**: 57 · **Contributors**: 31
+- **Stars**: 3,746 · **Forks**: 130 · **Open issues**: 57 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 43 · **Open PRs**: 14 · **Closed issues**: 32 · **Open issues**: 25 · **Commits**: 96
+- **Releases**: 19 · **Merged PRs**: 45 · **Open PRs**: 8 · **Closed issues**: 32 · **Open issues**: 25 · **Commits**: 98
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 5 | 9 | 0 | 0 | 5 |
-| last60d | 2026-10-31 | 0 | 5 | 9 | 0 | 0 | 5 |
-| 90d | 2026-10-01 | 0 | 5 | 11 | 0 | 1 | 5 |
-| last180d | 2026-07-03 | 0 | 5 | 13 | 0 | 2 | 5 |
-| 360d | 2026-01-04 | 0 | 5 | 14 | 1 | 4 | 5 |
-| last720d | 2025-01-09 | 1 | 11 | 14 | 3 | 6 | 14 |
+| 30d | 2026-12-01 | 0 | 7 | 3 | 0 | 0 | 7 |
+| last60d | 2026-11-01 | 0 | 7 | 3 | 0 | 0 | 7 |
+| 90d | 2026-10-02 | 0 | 7 | 5 | 0 | 1 | 7 |
+| last180d | 2026-07-04 | 0 | 7 | 7 | 0 | 2 | 7 |
+| 360d | 2026-01-05 | 0 | 7 | 8 | 1 | 4 | 7 |
+| last720d | 2025-01-10 | 1 | 13 | 8 | 3 | 6 | 16 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:30:33Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:01Z._
