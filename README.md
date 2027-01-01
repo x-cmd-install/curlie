@@ -14,11 +14,11 @@ x install curlie
 
 ## Code insight
 
-Total: **1,035** lines of code across **19** files in the top 5 languages.
+Total: **1,138** lines of code across **19** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,033 | 45 | 89 | 16 |
+| Go | 1,136 | 48 | 95 | 16 |
 | Sh | 1 | 1 | 1 | 1 |
 | Yaml | 1 | 0 | 0 | 1 |
 | Markdown | 0 | 99 | 55 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.2` (2025-03-07)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 3,746 · **Forks**: 130 · **Open issues**: 57 · **Contributors**: 31
+- **Stars**: 3,746 · **Forks**: 134 · **Open issues**: 57 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 45 · **Open PRs**: 8 · **Closed issues**: 32 · **Open issues**: 25 · **Commits**: 98
+- **Releases**: 19 · **Merged PRs**: 47 · **Open PRs**: 10 · **Closed issues**: 32 · **Open issues**: 25 · **Commits**: 100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 7 | 3 | 0 | 0 | 7 |
-| last60d | 2026-11-01 | 0 | 7 | 3 | 0 | 0 | 7 |
-| 90d | 2026-10-02 | 0 | 7 | 5 | 0 | 1 | 7 |
-| last180d | 2026-07-04 | 0 | 7 | 7 | 0 | 2 | 7 |
-| 360d | 2026-01-05 | 0 | 7 | 8 | 1 | 4 | 7 |
-| last720d | 2025-01-10 | 1 | 13 | 8 | 3 | 6 | 16 |
+| 30d | 2026-12-02 | 0 | 9 | 5 | 0 | 0 | 9 |
+| last60d | 2026-11-02 | 0 | 9 | 5 | 0 | 0 | 9 |
+| 90d | 2026-10-03 | 0 | 9 | 7 | 0 | 1 | 9 |
+| last180d | 2026-07-05 | 0 | 9 | 9 | 0 | 2 | 9 |
+| 360d | 2026-01-06 | 0 | 9 | 10 | 1 | 4 | 9 |
+| last720d | 2025-01-11 | 1 | 15 | 10 | 3 | 6 | 18 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for curlie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:01Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:30Z._
