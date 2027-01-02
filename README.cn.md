@@ -14,11 +14,11 @@ x install curlie
 
 ## 代码洞察
 
-合计: **1,138** 行代码（覆盖前 5 种语言、共 **19** 个文件）。
+合计: **1,194** 行代码（覆盖前 5 种语言、共 **20** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,136 | 48 | 95 | 16 |
+| Go | 1,192 | 51 | 99 | 17 |
 | Sh | 1 | 1 | 1 | 1 |
 | Yaml | 1 | 0 | 0 | 1 |
 | Markdown | 0 | 99 | 55 | 1 |
@@ -41,69 +41,81 @@ x install curlie
 
 ## 发布
 
-- **最新版本**: `v1.8.2` (2025-03-07)
-- **最近提交**: 2026-12-31
-- **Release 含资产**: 36 个
+- **最新版本**: `v1.9.0` (2027-01-01)
+- **最近提交**: 2027-01-01
+- **Release 含资产**: 34 个
 
 ## 流行度
 
-- **Star**: 3,746 · **Fork**: 134 · **开放 issue**: 57 · **贡献者**: 33
+- **Star**: 3,746 · **Fork**: 136 · **开放 issue**: 57 · **贡献者**: 35
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 47 · **开放 PR**: 10 · **已关闭 issue**: 32 · **开放 issue**: 25 · **提交数**: 100
+- **发布数**: 20 · **已合并 PR**: 49 · **开放 PR**: 10 · **已关闭 issue**: 33 · **开放 issue**: 24 · **提交数**: 102
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 9 | 5 | 0 | 0 | 9 |
-| last60d | 2026-11-02 | 0 | 9 | 5 | 0 | 0 | 9 |
-| 90d | 2026-10-03 | 0 | 9 | 7 | 0 | 1 | 9 |
-| last180d | 2026-07-05 | 0 | 9 | 9 | 0 | 2 | 9 |
-| 360d | 2026-01-06 | 0 | 9 | 10 | 1 | 4 | 9 |
-| last720d | 2025-01-11 | 1 | 15 | 10 | 3 | 6 | 18 |
+| 30d | 2026-12-03 | 1 | 11 | 5 | 0 | 0 | 11 |
+| last60d | 2026-11-03 | 1 | 11 | 5 | 0 | 0 | 11 |
+| 90d | 2026-10-04 | 1 | 11 | 7 | 0 | 1 | 11 |
+| last180d | 2026-07-06 | 1 | 11 | 9 | 0 | 2 | 11 |
+| 360d | 2026-01-07 | 1 | 11 | 10 | 1 | 4 | 11 |
+| last720d | 2025-01-12 | 2 | 17 | 10 | 3 | 6 | 20 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [curlie_1.8.2_checksums.txt](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_checksums.txt) | 3.1 KiB | `other` |
-| [curlie_1.8.2_checksums.txt.pem](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_checksums.txt.pem) | 3.0 KiB | `other` |
-| [curlie_1.8.2_checksums.txt.sig](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_checksums.txt.sig) | 96 B | `other` |
-| [curlie_1.8.2_darwin_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_darwin_amd64.tar.gz) | 1.0 MiB | `native/darwin/x64` |
-| [curlie_1.8.2_darwin_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_darwin_arm64.tar.gz) | 1008.4 KiB | `native/darwin/arm64` |
-| [curlie_1.8.2_freebsd_386.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_freebsd_386.tar.gz) | 998.8 KiB | `native/unknown` |
-| [curlie_1.8.2_freebsd_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_freebsd_amd64.tar.gz) | 1.0 MiB | `native/linux/x64` |
-| [curlie_1.8.2_freebsd_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_freebsd_arm64.tar.gz) | 972.1 KiB | `native/linux/arm64` |
-| [curlie_1.8.2_freebsd_armv6.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_freebsd_armv6.tar.gz) | 995.3 KiB | `native/linux/arm` |
-| [curlie_1.8.2_freebsd_armv7.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_freebsd_armv7.tar.gz) | 991.5 KiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_386.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_386.deb) | 1020.8 KiB | `other` |
-| [curlie_1.8.2_linux_386.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_386.rpm) | 1.0 MiB | `other` |
-| [curlie_1.8.2_linux_386.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_386.tar.gz) | 1020.2 KiB | `native/unknown` |
-| [curlie_1.8.2_linux_amd64.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_amd64.deb) | 1.0 MiB | `native/linux/x64` |
-| [curlie_1.8.2_linux_amd64.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_amd64.rpm) | 1.1 MiB | `native/linux/x64` |
-| [curlie_1.8.2_linux_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_amd64.tar.gz) | 1.0 MiB | `native/linux/x64` |
-| [curlie_1.8.2_linux_arm64.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_arm64.deb) | 996.6 KiB | `native/linux/arm64` |
-| [curlie_1.8.2_linux_arm64.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_arm64.rpm) | 1017.8 KiB | `native/linux/arm64` |
-| [curlie_1.8.2_linux_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_arm64.tar.gz) | 995.3 KiB | `native/linux/arm64` |
-| [curlie_1.8.2_linux_armv6.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv6.deb) | 1016.0 KiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_armv6.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv6.rpm) | 1.0 MiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_armv6.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv6.tar.gz) | 1015.3 KiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_armv7.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv7.deb) | 1011.6 KiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_armv7.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv7.rpm) | 1.0 MiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_armv7.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_armv7.tar.gz) | 1011.1 KiB | `native/linux/arm` |
-| [curlie_1.8.2_linux_ppc64le.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_ppc64le.deb) | 1000.0 KiB | `other` |
-| [curlie_1.8.2_linux_ppc64le.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_ppc64le.rpm) | 1021.1 KiB | `other` |
-| [curlie_1.8.2_linux_ppc64le.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_ppc64le.tar.gz) | 998.4 KiB | `native/unknown` |
-| [curlie_1.8.2_linux_s390x.deb](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_s390x.deb) | 1.0 MiB | `runtime/deb/s390x` |
-| [curlie_1.8.2_linux_s390x.rpm](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_s390x.rpm) | 1.1 MiB | `other` |
-| [curlie_1.8.2_linux_s390x.tar.gz](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_linux_s390x.tar.gz) | 1.0 MiB | `native/unknown` |
-| [curlie_1.8.2_windows_386.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_386.zip) | 1.1 MiB | `native/win/x64` |
-| [curlie_1.8.2_windows_amd64.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_amd64.zip) | 1.1 MiB | `native/win/x64` |
-| [curlie_1.8.2_windows_arm64.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_arm64.zip) | 1.0 MiB | `native/win/arm64` |
-| [curlie_1.8.2_windows_armv6.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv6.zip) | 1.1 MiB | `native/win/x64` |
-| [curlie_1.8.2_windows_armv7.zip](https://github.com/rs/curlie/releases/download/v1.8.2/curlie_1.8.2_windows_armv7.zip) | 1.1 MiB | `native/win/x64` |
+| [curlie_1.9.0_checksums.txt](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_checksums.txt) | 2.9 KiB | `other` |
+| [curlie_1.9.0_checksums.txt.pem](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_checksums.txt.pem) | 3.0 KiB | `other` |
+| [curlie_1.9.0_checksums.txt.sig](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_checksums.txt.sig) | 96 B | `other` |
+| [curlie_1.9.0_darwin_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_darwin_amd64.tar.gz) | 1.4 MiB | `native/darwin/x64` |
+| [curlie_1.9.0_darwin_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_darwin_arm64.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
+| [curlie_1.9.0_freebsd_386.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_freebsd_386.tar.gz) | 1.3 MiB | `native/unknown` |
+| [curlie_1.9.0_freebsd_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_freebsd_amd64.tar.gz) | 1.3 MiB | `native/linux/x64` |
+| [curlie_1.9.0_freebsd_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_freebsd_arm64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
+| [curlie_1.9.0_freebsd_armv6.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_freebsd_armv6.tar.gz) | 1.2 MiB | `native/linux/arm` |
+| [curlie_1.9.0_freebsd_armv7.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_freebsd_armv7.tar.gz) | 1.2 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_386.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_386.deb) | 1.3 MiB | `other` |
+| [curlie_1.9.0_linux_386.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_386.rpm) | 1.3 MiB | `other` |
+| [curlie_1.9.0_linux_386.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_386.tar.gz) | 1.3 MiB | `native/unknown` |
+| [curlie_1.9.0_linux_amd64.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_amd64.deb) | 1.4 MiB | `native/linux/x64` |
+| [curlie_1.9.0_linux_amd64.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_amd64.rpm) | 1.4 MiB | `native/linux/x64` |
+| [curlie_1.9.0_linux_amd64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_amd64.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [curlie_1.9.0_linux_arm64.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_arm64.deb) | 1.2 MiB | `native/linux/arm64` |
+| [curlie_1.9.0_linux_arm64.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_arm64.rpm) | 1.3 MiB | `native/linux/arm64` |
+| [curlie_1.9.0_linux_arm64.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_arm64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
+| [curlie_1.9.0_linux_armv6.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv6.deb) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_armv6.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv6.rpm) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_armv6.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv6.tar.gz) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_armv7.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv7.deb) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_armv7.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv7.rpm) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_armv7.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_armv7.tar.gz) | 1.3 MiB | `native/linux/arm` |
+| [curlie_1.9.0_linux_ppc64le.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_ppc64le.deb) | 1.2 MiB | `other` |
+| [curlie_1.9.0_linux_ppc64le.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_ppc64le.rpm) | 1.3 MiB | `other` |
+| [curlie_1.9.0_linux_ppc64le.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_ppc64le.tar.gz) | 1.3 MiB | `native/unknown` |
+| [curlie_1.9.0_linux_s390x.deb](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_s390x.deb) | 1.3 MiB | `runtime/deb/s390x` |
+| [curlie_1.9.0_linux_s390x.rpm](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_s390x.rpm) | 1.4 MiB | `other` |
+| [curlie_1.9.0_linux_s390x.tar.gz](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_linux_s390x.tar.gz) | 1.3 MiB | `native/unknown` |
+| [curlie_1.9.0_windows_386.zip](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_windows_386.zip) | 1.4 MiB | `native/win/x64` |
+| [curlie_1.9.0_windows_amd64.zip](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_windows_amd64.zip) | 1.4 MiB | `native/win/x64` |
+| [curlie_1.9.0_windows_arm64.zip](https://github.com/rs/curlie/releases/download/v1.9.0/curlie_1.9.0_windows_arm64.zip) | 1.3 MiB | `native/win/arm64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/curlie) 上共有 **60** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**49** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.8.2` | ⚠️ outdated |
+| Debian 14 | `1.8.2` | ⚠️ outdated |
+| Arch | `1.8.2` | ⚠️ outdated |
+| Homebrew | `1.9.0` | ✅ latest |
+| Nix unstable | `1.8.2` | ⚠️ outdated |
+| Alpine edge | `1.8.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.8.2` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -114,4 +126,4 @@ curlie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:44:31Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:33:57Z._
